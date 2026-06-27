@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SimpleInjector" Version="5.5.0" />
+    <PackageReference Include="ServiceStack.OrmLite.Sqlite.Data" Version="8.4.0" />
+    <PackageReference Include="NHibernate" Version="5.5.2" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.0-rc.2.24474.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\Application\Ports\Codeteam.ApplicationPorts\Codeteam.ApplicationPorts.csproj" />
+    <ProjectReference Include="..\Driven\Codeteam.Notify.Mail\Codeteam.Notify.Mail.csproj" />
+    <ProjectReference Include="..\Driven\Codeteam.Repository.InMemory\Codeteam.Repository.InMemory.csproj" />
+    <ProjectReference Include="..\Driven\Codeteam.Repository.NHibernate\Codeteam.Repository.NHibernate.csproj" />
+    <ProjectReference Include="..\Driven\Codeteam.Security.CA\Codeteam.Security.CA.csproj" />
+  </ItemGroup>
+
+</Project>

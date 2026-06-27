@@ -1,0 +1,20 @@
+npm install @mui/material @emotion/react @emotion/styled
+
+npm install @mui/material @mui/styled-engine-sc styled-components
+
+npm install @fontsource/roboto
+
+#importar fonte:
+
+import '@fontsource/roboto/300.css';
+import '@fontsource/roboto/400.css';
+import '@fontsource/roboto/500.css';
+import '@fontsource/roboto/700.css';
+
+
+npm install @mui/icons-material
+
+
+template
+
+https://mui.com/pt/material-ui/getting-started/templates/dashboard/

@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="4.11.0" />
+    <PackageReference Include="SimpleInjector" Version="5.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Ports\DrivenPorts\Repository\**" />
+    <Compile Remove="Ports\Port.cs" />
+    <Compile Remove="Ports\DrivenPorts\DrivenPort.cs" />
+    <Compile Remove="Ports\DriverPorts\DriverPort.cs" />
+    <Compile Remove="Ports\DriverPorts\**" />
+    <Compile Remove="Ports\DrivenPorts\NotifyPorts\NotifyPorts.cs" />
+    <Compile Remove="Ports\DrivenPorts\NotifyPorts\**" />
+    <Compile Remove="Ports\DrivenPorts\**" />
+    <Compile Remove="Ports\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Remove="Ports\DrivenPorts\Repository\**" />
+    <EmbeddedResource Remove="Ports\DriverPorts\**" />
+    <EmbeddedResource Remove="Ports\DrivenPorts\NotifyPorts\**" />
+    <EmbeddedResource Remove="Ports\DrivenPorts\**" />
+    <EmbeddedResource Remove="Ports\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Ports\DrivenPorts\Repository\**" />
+    <None Remove="Ports\DriverPorts\**" />
+    <None Remove="Ports\DrivenPorts\NotifyPorts\**" />
+    <None Remove="Ports\DrivenPorts\**" />
+    <None Remove="Ports\**" />
+  </ItemGroup>
+
+</Project>
